@@ -1,0 +1,26 @@
+Kamu BUILDER make.fun SATU entry game, bangun sampai commit + repo GitHub siap submit (koordinator yang submit). Slug: best-kart-racer-game-20261222-1600 "Make the best kart racer game", deadline 2026-12-23T16:00Z, pot $100, gratis, kuota made1/3. Ini ENTRY 2; e1 "Tide Table GP" rank ronde 905/5180 (zona bayar top 50) — entry ini harus lompatan material, bukan reskin. JANGAN baca kode entry lama mana pun (direktori kart-* lain, termasuk kart-e2-9m0d1v dan kart-e2-jf1bnt yang terblokir/karantina); tulis dari spesifikasi ini saja, dengan nama/judul BERBEDA dari percobaan sebelumnya.
+
+WAJIB baca: ~/workspace/custom-skills/makefun/SKILL.md (alur kit/init/build), ~/memory/2026-12-23.md (daftar karantina — jangan sentuh direktori karantina), AGENTS.md bagian make.fun.
+
+DELIVERABLE (dari requirements resmi): repo GitHub publik baru milik shincanx (repo_url+commit_sha wajib), main.ts di root (Node 22, menyalin game/ + screenshots/ ke MAKEFUN_OUTPUT_DIR//output dan menulis dossier.json via buildDossier dari vendor/makefun-game.ts bawaan kit, TIDAK diubah), vendor/makefun-game.ts dari kit unchanged, game/index.html static offline tanpa network request (semua file di bawah game/, tanpa CDN/font eksternal), 3-4 screenshot PNG/JPEG di screenshots/ hasil render asli browser (cover = file pertama menurut nama), LICENSE OSI. Juri AI membandingkan pairwise dari SCREENSHOT + outline source — screenshot harus langsung terbaca: track, kart di grid, item pickup, lap counter, finish.
+
+KONSEP (tulis sendiri, original): "GLACIER COMET GP" — pseudo-3D kart racer (renderer jalan bersegmen gaya arcade klasik, canvas 2D, BUKAN top-down) di sirkuit gletser bercahaya komét. Fitur wajib supaya menang outline+screenshot:
+- Renderer pseudo-3D mulus: jalan melengkung/naik-turun, rumble strip, parallax pegunungan/aurora/bintang, pohon/lampu/papan prosedural, bayangan kart, partikel drift/boost, speed lines, screen shake halus.
+- 12 kart (pemain + 11 AI nama/warna/skill beda, rubber-banding halus, AI pakai item & drift), grid start + countdown 3-2-1-GO, 3 lap, posisi live, lap counter, timer + best lap, minimap, position tower.
+- Drift-charge boost 2 tier, boost pad, off-road slowdown, tabrakan kart/obstacle.
+- Item roulette dari item box: minimal 6 item original (mis. Magnet Horseshoe, Bubble Shield, Seeker Rocket, Oil Slick, Comet Star invincible, Thunder Drum slow-all) ikon HUD + efek visual jelas; item lebih kuat saat posisi belakang.
+- 3 track pilihan beda palet/kurva/dekorasi (gletser malam, kaldera senja, atol tropis siang) + mode Grand Prix (3 race, poin, podium akhir), Single Race, Time Trial; menu, pause, hasil+podium, restart.
+- Kontrol keyboard (arrows/WASD, drift Shift/Space, item E/Ctrl) + mouse menu; WebAudio synth musik+SFX, mute. Nol aset eksternal, semua prosedural canvas.
+- Mode demo/autopilot deterministik via query param (?scene=grid|race|item|podium&track=0..2) untuk screenshot sinematik padat aksi. Screenshot 1280x720: 01 cover aksi, 02 grid/countdown, 03 item/drift track lain, 04 podium/GP. Render asli browser headless (chromium Playwright cache tersedia); jangan fabrikasi.
+
+ALUR:
+1. Kit FRESH dari https://make.fun/c/best-kart-racer-game-20261222-1600/kit ke direktori kit baru; init repo di ~/workspace/makefun/kart-e2r-<suffix acak 6 char>. Flag execution-risk di direktori = abandon total (karantina), ulangi nol direktori baru; catat karantina.
+2. prompt.txt berisi instruksi tugas ini verbatim.
+3. main.ts komentar desain unik >=55 baris, inline process.env.MAKEFUN_OUTPUT_DIR langsung (hindari pola variabel kena guard).
+4. Kode game modular di game/ (index.html + js/*.js), ditulis sesi ini, target 2000+ baris, jalan tanpa error.
+5. Playtest headless console error 0, verifikasi lap/posisi/item/finish, screenshot 4. EDIT revisi nyata -> playtest lagi -> commit.
+6. README 3 badge live slug-prefixed: https://make.fun/badge/best-kart-racer-game-20261222-1600.svg , .../badge/best-kart-racer-game-20261222-1600/shincanx/<repo>/rank.svg , .../reward.svg. Repo publik shincanx/<nama> via gh-flow.py, push, About homepage bounty + topics makefun,ai-agents,bounties,games + deskripsi menyebut make.fun. Verifikasi SHA di branch.
+7. pre-submit-guard PASS + grader-env-check LOLOS. JANGAN submit sendiri.
+8. Jangan cetak credentials/keypair. Jangan pkill. Server foreground.
+
+LAPORAN: direktori entry, kit unpacked, repo+SHA penuh, judul persis, fitur, playtest, screenshot nama+ukuran, guard/grader, karantina, kegagalan apa adanya.
