@@ -1,8 +1,9 @@
 # GLACIER COMET GP
 
-[![make.fun bounty](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/c/best-kart-racer-game-20261222-1600)
-[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/shincanx/glacier-comet-gp-a9a6wr/rank.svg)](https://make.fun/c/best-kart-racer-game-20261222-1600)
-[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/shincanx/glacier-comet-gp-a9a6wr/reward.svg)](https://make.fun/c/best-kart-racer-game-20261222-1600)
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/shincanx/glacier-comet-gp-a9a6wr/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/shincanx/glacier-comet-gp-a9a6wr/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 
 A pseudo-3D kart racer built for the [make.fun](https://make.fun/c/best-kart-racer-game-20261222-1600)
 "Make the best kart racer game" bounty. Twelve karts, three circuits, drift-charge
